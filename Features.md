@@ -45,6 +45,8 @@ These can either be specified by:
 - A Key
 -- This allows you to get the Id from a Key and use that as value of a Property. This facilitates populating ContentPicker properties on a Content Item with a valid Id from the current environment.
 
+<b>When is Content created?</b>
+
 Content creation happens as part of the building of the DefinedContent cache. The cache is initialized whenever the first call to DefinedContent is made during the life of an application. We do not currently hook into any Umbraco Events.
 
 #### XML Configuration
