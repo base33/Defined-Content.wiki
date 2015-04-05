@@ -1,4 +1,4 @@
-**DefinedContent** is a plugin for [Umbraco](http://www.umbraco.com) that solves the problem of hard coding Node Ids in templates and C# code. 
+**DefinedContent is a plugin for [Umbraco](http://www.umbraco.com) that solves the problem of hard coding Node Ids in templates and C# code.** 
 
 
 Please submit any issues via the repo Issue section on git hub https://github.com/base33/Defined-Content/issues. 
