@@ -36,6 +36,7 @@ Content creation can be enabled on keys but requires that you provide the follow
 - The Name of the Item
 
 <b>Default Property Values</b>
+
 You can specify Default values for properties if necessary, for instance, if the Content Type you are creating has some mandatory properties.
 
 These can either be specified by:
