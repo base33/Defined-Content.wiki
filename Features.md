@@ -26,9 +26,27 @@ As if all that functionality wasn't enough, DefinedContent can go even further!
 #### Content Creation
 Yes DefinedContent allows you to Create items that don't exist!
 
-Content creation must can be enabled on keys but requires that you provide the following information:
+Content creation can be enabled on keys but requires that you provide the following information:
 
 - A way to resolve the parent
--- 
+-- Content Id
+-- Another Key
+-- XPath
+- The Content Type (Document Type) of the Item
+- The Name of the Item
 
-One of the main drivers behind DefinedContent was a project I was working on whereby I had no control over the environment that my code was being deployed into. I had to hand what I had written off with a long 
+<b>Default Property Values</b>
+You can specify Default values for properties if necessary, for instance, if the Content Type you are creating has some mandatory properties.
+
+These can either be specified by:
+
+- Static value
+- A Key
+-- This allows you to get the Id from a Key and use that as value of a Property. This facilitates populating ContentPicker properties on a Content Item with a valid Id from the current environment.
+
+Content creation happens as part of the building of the DefinedContent cache. The cache is initialized whenever the first call to DefinedContent is made during the life of an application. We do not currently hook into any Umbraco Events.
+
+#### XML Configuration
+DefinedContent keys are each stored in an individual XML file. This allows you to copy the XML files easily between environments with a deployment.
+
+These could even be distributed with other Umbraco packages. Obviously you would have to have DefinedContent listed as a dependency but this would allow you to ensure that any content items you needed were created automatically and give you a way to reference them.
