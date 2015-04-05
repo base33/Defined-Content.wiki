@@ -43,7 +43,7 @@ Again, I normally have a class which wraps the Dictionary Ids such as:
         }
     }
 
-Now I can reference my search page by PageIds.SearchPageId, which is actually quite nice. Again this solves our problem of updating lots of references if an Id changes and it solves the problem with the Constants class that I need to recompile my code in order to change and Id.
+Now I can reference my search page by PageIds.SearchPageId, which is actually quite nice. Again this solves our problem of updating lots of references if an Id changes and it solves the problem with the Constants class that I need to recompile my code in order to change an Id.
 
 If an Id does change though, either per environment or for some other reason then we still have to remember to go through and update the Dictionary items.
 
