@@ -1,5 +1,3 @@
-## Why we need DefinedContent
-
 ### The Problem
 Quite often we find ourselves needing to reference a particular page in our site structure for one reason or another. This often leads to people having to reference the Id of a particular page.
 
