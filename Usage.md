@@ -56,7 +56,7 @@ This method will not throw any exceptions.
 
 ### Calling without a full UmbracoContext (WebApi / Custom Page)
 
-When in a WebApi or on a Custom Page the UmbracoContext.Current.PageId property will be null. This means that if we are using a relative XPath expression to resolve a Key then DefinedContent will not be able to work resolve the $currentPage variable in the XPath expression.
+When in a WebApi or on a Custom Page the UmbracoContext.Current.PageId property will be null. This means that if we are using a relative XPath expression to resolve a Key then DefinedContent will not be able to resolve the $currentPage variable in the XPath expression.
 
 In this case you must use tell DefinedContent what you want it to use as the current page. All of the above method have an overload that allows you to pass in the integer of the current page:
 
