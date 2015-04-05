@@ -53,3 +53,15 @@ This method will throw an exception if the Key cannot be found.
 This static method will attempt to resolve the Node Id of the passed Key. It returns a nullable integer, allowing you to check if Node Id resolution completed successfully.
 
 This method will not throw any exceptions.
+
+### Calling without a full UmbracoContext (WebApi / Custom Page)
+
+When in a WebApi or on a Custom Page the UmbracoContext.Current.PageId property will be null. This means that if we are using a relative XPath expression to resolve a Key then DefinedContent will not be able to work resolve the $currentPage variable in the XPath expression.
+
+In this case you must use tell DefinedContent what you want it to use as the current page. All of the above method have an overload that allows you to pass in the integer of the current page:
+
+	DefinedContent.Id("key", 1234);
+	DefinedContent.TypedContent("key", 1234);
+	DefinedContent.TryGetId("key", 1234);
+
+This will tell DefinedContent to use 1234 as the $currentPage.
