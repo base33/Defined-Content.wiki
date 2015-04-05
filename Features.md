@@ -24,8 +24,11 @@ XPath can be either statically referenced from the Root or use the $currentPage 
 As if all that functionality wasn't enough, DefinedContent can go even further!
 
 #### Content Creation
-Yes DefinedContent allows you to Create certain items that don't exist!
+Yes DefinedContent allows you to Create items that don't exist!
 
+Content creation must can be enabled on keys but requires that you provide the following information:
 
+- A way to resolve the parent
+-- 
 
 One of the main drivers behind DefinedContent was a project I was working on whereby I had no control over the environment that my code was being deployed into. I had to hand what I had written off with a long 
