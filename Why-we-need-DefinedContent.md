@@ -52,3 +52,5 @@ Another issue I have with this is that it feels like a bit of a hack. The Dictio
 Also, what if we have a multi language site? That means we have to maintain a list of our Dictionary items in each language the site supports or (using the code above) people in other languages will get lots of errors as the call to Convert.ToInt32 doesn't like if you pass in an empty string. 
 
 
+### The Answer
+DefinedContent fixes all of these problems and more! See [Features](https://github.com/base33/Defined-Content/wiki/Features) and [Usage](https://github.com/base33/Defined-Content/wiki/Usage) for more information.
