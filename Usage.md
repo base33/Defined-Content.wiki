@@ -13,7 +13,7 @@ You will either need to add a using statement at the top of a class or template:
 
 	@using DefinedContent;
 
-If, like me, you're lazy and don't want to have to reference DefinedContent at the top of every view then you can add it to the Web.config file FOUND IN THE \Views FODLER of your Umbraco project (not the one in the root of the project), under the <namespaces> node:
+If, like me, you're lazy and don't want to have to reference DefinedContent at the top of every view then you can add it to the Web.config file FOUND IN THE \Views FODLER of your Umbraco project (not the one in the root of the project), under the \<namespaces\> node:
 
 	<system.web.webPages.razor>
 			<namespaces>
