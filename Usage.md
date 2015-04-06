@@ -1,6 +1,6 @@
 ### Referencing DefinedContent
 
-Most operations you will need to perform can be accessed through static methods on the DefinedContent.
+Most operations you will need to perform can be accessed through static methods on the DefinedContent class.
 This exists in a namespace called DefinedContent.
 
 You will either need to add a using statement at the top of a class or template:
